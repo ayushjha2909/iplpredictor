@@ -128,7 +128,3 @@ pitch_type,expected_first_innings_score,pace_assist,spin_assist,dew_factor
 ```
 
 If pitch columns are not present, the code fills them from venue profiles in `src/features.py`.
-
-## Important Note
-
-This project is now structurally better, but the sample CSV is still small. To get realistic predictions, train on a full IPL dataset with many seasons and add richer columns such as playing XI strength, injuries, batting first score trends, player form, and recent match dates.
